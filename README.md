@@ -2,7 +2,7 @@
 
 아름넷을 켜 둔 채 쓩카 기판 전원을 껐다 켜도 다시 통신할 수 있도록 도와주는 Windows 매장용 프로그램입니다.
 
-**[매장용 설치 파일 다운로드 · v1.1 (ZIP)](https://github.com/kosturn/ssyungcar-usb-bridge/releases/download/v1.1/SsyungCar_Store_v1.1.zip)**
+**[매장용 설치 파일 다운로드 · v1.2 (ZIP, 그림 설명서 포함)](https://github.com/kosturn/ssyungcar-usb-bridge/releases/download/v1.2/SsyungCar_Store_v1.2.zip)**
 
 ## 설치 전 확인
 
@@ -12,9 +12,17 @@
 
 ## 설치 순서
 
-1. `SsyungCar_Store_v1.1.zip`의 압축을 모두 풉니다.
-2. `01_매장_설치안내.txt`에서 처음 설치하거나 기존 버전을 업데이트하는 방법을 확인합니다.
+1. `SsyungCar_Store_v1.2.zip`의 압축을 모두 풉니다.
+2. 압축을 푼 폴더에서 `쓩카_매장_사용설명서_v1.2.pdf`를 엽니다. 처음 설치할 때는 1~2쪽, 연결 확인은 3쪽, 제거는 4쪽을 참고하세요.
 3. `SsyungCarSetup.exe`를 실행해 안내에 따라 설치합니다.
 4. `SsyungCarStatus.exe`에서 연결 상태를 확인하고 영업 전에 시험 운행합니다.
 
-설치 프로그램 자체에는 코드 서명이 없습니다. [릴리스 페이지](https://github.com/kosturn/ssyungcar-usb-bridge/releases/tag/v1.1)에서 배포 ZIP의 SHA-256을 확인할 수 있습니다.
+## 업데이트와 제거
+
+- v1.1을 사용하는 매장은 새 설치 도구에서 **제거 기능 등록**을 누르세요. 기존 포트와 연결을 유지합니다.
+- 제거할 때는 주문과 배송을 마치고 기판을 켜 둔 채 아름넷을 종료하세요. Windows 앱 목록에서 **쓩카 USB 자동 연결**을 찾아 제거하거나, v1.2 설치기에서 **제거하기**를 선택하세요.
+- 화면에 표시된 기판 번호를 확인한 뒤 **자동 연결 제거**를 누르세요. 아름넷 설정과 공용 USBip 드라이버는 유지됩니다. Windows 앱 목록으로 제거한 경우 재부팅하면 제거 도구 자체도 정리됩니다.
+
+## 배포 파일 확인
+
+설치 프로그램 자체에는 코드 서명이 없습니다. [릴리스 페이지](https://github.com/kosturn/ssyungcar-usb-bridge/releases/tag/v1.2)에서 배포 ZIP의 SHA-256을 확인할 수 있습니다.
